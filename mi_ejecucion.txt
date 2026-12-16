@@ -1,0 +1,22 @@
+El nombre del script ejecutado
+01-cola.sbatch
+
+El comando utilizado para enviarlo a la cola
+hpc@codespaces-0de939:~/practica$ sbatch 01-cola.sbatch
+Submitted batch job 1
+
+El identificador del trabajo
+1
+
+La salida obtenida al consultar el estado del trabajo
+hpc@codespaces-0de939:~/practica$ squeue -u "$USER"
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+                 1  docencia     cola      hpc  R       0:17      1 aula01
+hpc@codespaces-0de939:~/practica$ squeue -u "$USER"
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+
+El contenido de la salida generada por el trabajo
+hpc@codespaces-0de939:~/practica$ cat cola-1.out
+Trabajo 1 en codespaces-0de939
+2026-12-16T18:17:06+00:00
+2026-12-16T18:19:06+00:00
